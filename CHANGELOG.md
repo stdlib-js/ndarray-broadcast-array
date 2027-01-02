@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`56c72a9`](https://github.com/stdlib-js/stdlib/commit/56c72a97f7bc4f1ea7156c1e4e739a9aa18f992a) - **docs:** improve doctests for ndarray instances in `ndarray/broadcast-array` [(#18166)](https://github.com/stdlib-js/stdlib/pull/18166) _(by Adarsh Mishra, Athan Reines)_
 -   [`6d6b9d4`](https://github.com/stdlib-js/stdlib/commit/6d6b9d42d8904ca49fb55e2ca464780573886aa0) - **bench:** refactor to use string interpolation in `@stdlib/ndarray` [(#11446)](https:-/github.com/stdlib-js/stdlib/pull/11446) _(by Karan Anand)_
 
 </details>
@@ -24,8 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Adarsh Mishra
+-   Athan Reines
 -   Karan Anand
 
 </section>
